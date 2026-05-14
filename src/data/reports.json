@@ -1,0 +1,10 @@
+[
+  {
+    "id": "model-native-agent-tool-use",
+    "title": "Tool-Use Layer in Model-Native Agents",
+    "shortTitle": "MNA Tool-Use",
+    "description": "A bilingual research report focused on the tool-use layer of model-native agents: native tool interfaces, MCP, web/computer use, coding agents, evaluation, safety, and runtime governance.",
+    "tags": ["Tool-use", "Model-Native Agent", "Literature Review"],
+    "updated": "2026-05-12"
+  }
+]

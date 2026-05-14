@@ -1,0 +1,185 @@
+{
+  "model-native-agent-tool-use": {
+    "hero": {
+      "badge": {
+        "zh": "数据驱动 · Tool-Use Layer · 2023-2026",
+        "en": "Data-driven · Tool-Use Layer · 2023-2026"
+      },
+      "title": {
+        "zh": "Model-Native Agent 的 Tool-Use Layer 研究态势报告",
+        "en": "Tool-Use Layer in Model-Native Agents: Research Landscape Report"
+      },
+      "subtitle": {
+        "zh": "聚焦模型原生智能体中的工具使用层：工具发现、工具选择、工具执行、状态反馈、恢复治理、评估基准与安全风险。",
+        "en": "A focused literature map for the tool-use layer in model-native agents: discovery, selection, execution, state feedback, recovery, governance, benchmarks, and safety."
+      },
+      "claim": {
+        "zh": "该方向正在从一次性 function calling 转向模型原生的 tool interface：工具 schema、运行时状态、权限边界、执行反馈和评估协议都成为 agent 能力的一部分。",
+        "en": "The field is moving from one-off function calling toward model-native tool interfaces where schemas, runtime state, permissions, execution feedback, and evaluation protocols become part of agent capability."
+      },
+      "stats": [
+        {
+          "value": "55",
+          "label": {
+            "zh": "收录论文",
+            "en": "Papers indexed"
+          },
+          "detail": {
+            "zh": "core + secondary",
+            "en": "core + secondary"
+          },
+          "tone": "blue"
+        },
+        {
+          "value": "6",
+          "label": {
+            "zh": "研究层面",
+            "en": "Research layers"
+          },
+          "detail": {
+            "zh": "foundation/interface/runtime/eval",
+            "en": "foundation/interface/runtime/eval"
+          },
+          "tone": "purple"
+        },
+        {
+          "value": "2025+",
+          "label": {
+            "zh": "评估爆发",
+            "en": "Evaluation surge"
+          },
+          "detail": {
+            "zh": "stateful, safety, MCP",
+            "en": "stateful, safety, MCP"
+          },
+          "tone": "teal"
+        },
+        {
+          "value": "MCP",
+          "label": {
+            "zh": "协议趋势",
+            "en": "Protocol trend"
+          },
+          "detail": {
+            "zh": "真实工具服务器",
+            "en": "real tool servers"
+          },
+          "tone": "orange"
+        }
+      ]
+    },
+    "sections": [
+      {"id": "overview", "number": "01", "label": {"zh": "概览", "en": "Overview"}, "title": {"zh": "概览 / Overview", "en": "Overview"}, "description": {"zh": "研究问题、核心判断和论文库范围。", "en": "Research question, core claim, and database scope."}},
+      {"id": "landscape", "number": "02", "label": {"zh": "全景", "en": "Landscape"}, "title": {"zh": "全景 / Landscape", "en": "Landscape"}, "description": {"zh": "按年份、研究层面、收录优先级观察 tool-use layer 的发展。", "en": "Read the tool-use layer by year, research layer, and inclusion priority."}},
+      {"id": "taxonomy", "number": "03", "label": {"zh": "分类", "en": "Taxonomy"}, "title": {"zh": "分类 / Taxonomy", "en": "Taxonomy"}, "description": {"zh": "将论文组织为 foundation、native interface、architecture、evaluation、safety 和 runtime。", "en": "Group papers into foundation, native interface, architecture, evaluation, safety, and runtime."}},
+      {"id": "architecture", "number": "04", "label": {"zh": "架构", "en": "Architecture"}, "title": {"zh": "架构 / Architecture", "en": "Architecture"}, "description": {"zh": "Tool-use layer 在 model-native agent 中的阶段、技术路线和范式演进。", "en": "Stages, technical routes, and paradigm evolution of the tool-use layer."}},
+      {"id": "methods", "number": "05", "label": {"zh": "技术", "en": "Methods"}, "title": {"zh": "技术 / Methods", "en": "Methods"}, "description": {"zh": "代表性技术路线和核心论文组合。", "en": "Representative method families and core paper groups."}},
+      {"id": "evaluation", "number": "06", "label": {"zh": "评估", "en": "Evaluation"}, "title": {"zh": "评估 / Evaluation", "en": "Evaluation"}, "description": {"zh": "比较 function calling、状态化交互、环境执行、安全治理和 MCP/runtime 评估。", "en": "Compare function calling, stateful interaction, environment execution, safety governance, and MCP/runtime evaluation."}},
+      {"id": "challenges", "number": "07", "label": {"zh": "挑战", "en": "Challenges"}, "title": {"zh": "挑战 / Challenges", "en": "Challenges"}, "description": {"zh": "工具幻觉、多跳依赖、状态漂移、权限边界、收益不稳定和跨语言工具使用。", "en": "Tool hallucination, multi-hop dependency, state drift, permissions, unstable benefit, and cross-lingual tool use."}},
+      {"id": "trends", "number": "08", "label": {"zh": "趋势", "en": "Trends"}, "title": {"zh": "趋势 / Trends", "en": "Trends"}, "description": {"zh": "从 prompt 工程走向协议化、状态化、可审计的工具运行时。", "en": "From prompt engineering to protocolized, stateful, auditable tool runtimes."}},
+      {"id": "gaps", "number": "09", "label": {"zh": "空白", "en": "Gaps"}, "title": {"zh": "空白 / Research Gaps", "en": "Research Gaps"}, "description": {"zh": "适合作为项目创新点和论文讨论的问题。", "en": "Open problems suitable for project positioning and paper discussion."}},
+      {"id": "discussion", "number": "10", "label": {"zh": "讨论", "en": "Discussion"}, "title": {"zh": "讨论 / Discussion", "en": "Discussion"}, "description": {"zh": "用于组会、导师讨论和研究定位的问题。", "en": "Questions for group meetings, advisor discussion, and research positioning."}},
+      {"id": "appendix", "number": "附录", "label": {"zh": "附录", "en": "Appendix"}, "title": {"zh": "附录 / Appendix", "en": "Appendix"}, "description": {"zh": "论文库字段、筛选标准和维护说明。", "en": "Paper database fields, inclusion rules, and maintenance notes."}}
+    ],
+    "taxonomy": [
+      {"id": "foundations", "name": {"zh": "Tool-Use Foundations / 工具使用基础", "en": "Tool-Use Foundations"}, "description": {"zh": "早期范式：reason-act loop、自监督工具学习、模型调度工具、工具风险沙箱。", "en": "Early paradigms: reason-act loops, self-supervised tool learning, model-tool orchestration, and risk sandboxing."}, "children": [
+        {"name": "Reason-act loop", "count": 1, "paperIds": ["react-2023"]},
+        {"name": "Tool learning", "count": 1, "paperIds": ["toolformer-2023"]},
+        {"name": "Tool orchestration", "count": 2, "paperIds": ["chameleon-2023", "hugginggpt-2023"]},
+        {"name": "Early safety", "count": 1, "paperIds": ["toolemu-2023"]}
+      ]},
+      {"id": "interface", "name": {"zh": "Native Tool Interface / 原生工具接口", "en": "Native Tool Interface"}, "description": {"zh": "function calling、API schema、tool retrieval、MCP、什么时候该调用工具。", "en": "Function calling, API schema, tool retrieval, MCP, and deciding when to call tools."}, "children": [
+        {"name": "API grounding", "count": 3, "paperIds": ["toolllm-toolbench-2024", "gorilla-2024", "restgpt-2023"]},
+        {"name": "Function calling", "count": 4, "paperIds": ["bfcl-2025", "toolace-2024", "guided-structured-templates-2025", "dice-bench-2025"]},
+        {"name": "Tool retrieval", "count": 3, "paperIds": ["toolgen-2025", "meta-tool-2025", "unitoolcall-2026"]},
+        {"name": "Adaptive triggering", "count": 1, "paperIds": ["adaptive-tool-use-2025"]}
+      ]},
+      {"id": "architecture", "name": {"zh": "Tool-Use Agent Architecture / 工具型智能体架构", "en": "Tool-Use Agent Architecture"}, "description": {"zh": "web、computer、terminal、coding、code-as-action 等环境交互式工具使用。", "en": "Environment-interactive tool use: web, computer, terminal, coding, and code-as-action agents."}, "children": [
+        {"name": "Web agents", "count": 2, "paperIds": ["mind2web-2023", "webarena-2024"]},
+        {"name": "Computer/terminal-use", "count": 3, "paperIds": ["osworld-2024", "osworld-mcp-2026", "terminal-bench-2026"]},
+        {"name": "Coding/code-action agents", "count": 4, "paperIds": ["swe-bench-2024", "codeact-2024", "swe-agent-2024", "swe-bench-mm-2025"]},
+        {"name": "Experience/memory", "count": 1, "paperIds": ["seer-2025"]}
+      ]},
+      {"id": "eval-runtime", "name": {"zh": "Evaluation, Safety, Runtime / 评估、安全与运行时", "en": "Evaluation, Safety, Runtime"}, "description": {"zh": "状态化 benchmark、安全、MCP、多工具工作流和可审计运行时。", "en": "Stateful benchmarks, safety, MCP, multi-tool workflows, and auditable runtime systems."}, "children": [
+        {"name": "Tool-use evaluation", "count": 17, "paperIds": ["api-bank-2023", "agentbench-2024", "gaia-2024", "mtu-bench-2024", "tau-bench-2025", "toolsandbox-2025", "toolhop-2025", "nestful-2025", "wildtoolbench-2026", "mint-2023", "toolqa-2023"]},
+        {"name": "Safety/reliability", "count": 4, "paperIds": ["agentharm-2025", "toolemu-2023", "mcp-landscape-2025", "tool-illusion-2026"]},
+        {"name": "MCP/runtime systems", "count": 9, "paperIds": ["livemcp-101-2025", "mcptoolbenchpp-2025", "mcp-atlas-2026", "mcp-agentbench-2026", "mcp-bench-2025", "livemcpbench-2026"]}
+      ]}
+    ],
+    "architectureStages": [
+      {"stage": {"zh": "工具发现", "en": "Tool discovery"}, "technicalRoute": {"zh": "API 检索、schema matching、MCP server discovery、open-world tool retrieval", "en": "API retrieval, schema matching, MCP server discovery, open-world tool retrieval"}, "representative": "Gorilla, ToolLLM, Meta-Tool, ToolGen", "paperIds": ["gorilla-2024", "toolllm-toolbench-2024", "meta-tool-2025", "toolgen-2025"]},
+      {"stage": {"zh": "工具选择", "en": "Tool selection"}, "technicalRoute": {"zh": "function calling、tool token generation、structured template、multi-hop planning、adaptive triggering", "en": "Function calling, tool-token generation, structured templates, multi-hop planning, adaptive triggering"}, "representative": "BFCL, ToolACE, ToolHop, NESTFUL, Adaptive Tool Use", "paperIds": ["bfcl-2025", "toolace-2024", "toolhop-2025", "nestful-2025", "adaptive-tool-use-2025"]},
+      {"stage": {"zh": "工具执行", "en": "Tool execution"}, "technicalRoute": {"zh": "API call、browser action、OS/terminal action、code-as-action、MCP invocation", "en": "API calls, browser actions, OS/terminal actions, code-as-action, MCP invocation"}, "representative": "WebArena, OSWorld, CodeAct, OSWorld-MCP", "paperIds": ["webarena-2024", "osworld-2024", "codeact-2024", "osworld-mcp-2026"]},
+      {"stage": {"zh": "状态反馈", "en": "State feedback"}, "technicalRoute": {"zh": "observation parsing、database state tracking、trajectory logging、experience recall", "en": "Observation parsing, database state tracking, trajectory logging, experience recall"}, "representative": "tau-bench, ToolSandbox, MINT, SEER", "paperIds": ["tau-bench-2025", "toolsandbox-2025", "mint-2023", "seer-2025"]},
+      {"stage": {"zh": "恢复与治理", "en": "Recovery and governance"}, "technicalRoute": {"zh": "错误恢复、权限控制、安全评估、审计轨迹、runtime policy", "en": "Error recovery, permission control, safety evaluation, audit trails, runtime policy"}, "representative": "AgentHarm, ToolEmu, MCP security, The Tool Illusion", "paperIds": ["agentharm-2025", "toolemu-2023", "mcp-landscape-2025", "tool-illusion-2026"]}
+    ],
+    "architectureEvolution": [
+      {"period": "2023", "label": {"zh": "Reason-act 与工具编排原型", "en": "Reason-act and orchestration prototypes"}, "description": {"zh": "ReAct、Toolformer、Chameleon、HuggingGPT 定义工具调用、工具学习和工具编排的早期范式。", "en": "ReAct, Toolformer, Chameleon, and HuggingGPT define early tool-use, tool learning, and tool orchestration patterns."}},
+      {"period": "2024", "label": {"zh": "环境交互扩展", "en": "Environment interaction"}, "description": {"zh": "WebArena、OSWorld、SWE-bench 将工具层扩展到网页、桌面和代码仓库。", "en": "WebArena, OSWorld, and SWE-bench expand the tool layer to web, desktop, and repositories."}},
+      {"period": "2025", "label": {"zh": "状态化评估与安全", "en": "Stateful evaluation and safety"}, "description": {"zh": "BFCL、tau-bench、ToolSandbox、AgentHarm 把评估推进到状态、用户、权限和风险。", "en": "BFCL, tau-bench, ToolSandbox, and AgentHarm evaluate state, users, permissions, and risk."}},
+      {"period": "2026", "label": {"zh": "协议化运行时", "en": "Protocolized runtime"}, "description": {"zh": "MCP-Atlas、MCP-AgentBench、OSWorld-MCP 开始围绕真实 MCP servers 评估工具层。", "en": "MCP-Atlas, MCP-AgentBench, and OSWorld-MCP evaluate tool layers with real MCP servers."}}
+    ],
+    "methods": [
+      {"title": {"zh": "Foundation: reason-act、工具学习与工具编排", "en": "Foundation: reason-act, tool learning, and orchestration"}, "caption": {"zh": "早期工作定义工具调用作为模型行为和模型调度能力的一部分。", "en": "Foundational work treats tool calling and tool orchestration as model behavior."}, "paperIds": ["react-2023", "toolformer-2023", "chameleon-2023", "hugginggpt-2023", "toolemu-2023"]},
+      {"title": {"zh": "Native interface: API、function calling、tool retrieval、MCP", "en": "Native interface: API, function calling, tool retrieval, MCP"}, "caption": {"zh": "工具 schema、API grounding、工具检索和协议化运行时。", "en": "Tool schemas, API grounding, tool retrieval, and protocolized runtime interfaces."}, "paperIds": ["toolllm-toolbench-2024", "gorilla-2024", "bfcl-2025", "toolgen-2025", "meta-tool-2025", "adaptive-tool-use-2025"]},
+      {"title": {"zh": "Environment interaction: web、OS、terminal、coding", "en": "Environment interaction: web, OS, terminal, coding"}, "caption": {"zh": "工具使用从 API 扩展到浏览器、电脑和代码仓库。", "en": "Tool use expands from APIs to browsers, computers, and code repositories."}, "paperIds": ["webarena-2024", "osworld-2024", "terminal-bench-2026", "swe-bench-2024", "codeact-2024", "osworld-mcp-2026"]},
+      {"title": {"zh": "Evaluation and safety: stateful、harmful、runtime", "en": "Evaluation and safety: stateful, harmful, runtime"}, "caption": {"zh": "评估工具层是否可靠、安全、可恢复。", "en": "Evaluate whether the tool layer is reliable, safe, and recoverable."}, "paperIds": ["tau-bench-2025", "toolsandbox-2025", "agentharm-2025", "mcp-atlas-2026", "mcp-agentbench-2026"]}
+    ],
+    "evaluationMethods": [
+      {"method": {"zh": "静态 function calling", "en": "Static function calling"}, "paperIds": ["api-bank-2023", "bfcl-2025", "toolace-2024", "acebench-2025"], "pros": {"zh": "可控、易复现、适合测参数和 schema 对齐。", "en": "Controlled, reproducible, good for arguments and schema alignment."}, "cons": {"zh": "弱化状态变化、长期规划和真实工具副作用。", "en": "Underrepresents state changes, long-horizon planning, and real tool side effects."}},
+      {"method": {"zh": "状态化交互评估", "en": "Stateful interaction evaluation"}, "paperIds": ["tau-bench-2025", "toolsandbox-2025", "dice-bench-2025", "nestful-2025", "mint-2023"], "pros": {"zh": "能测多轮用户、数据库状态、嵌套调用和策略约束。", "en": "Tests multi-turn users, database state, nested calls, and policy constraints."}, "cons": {"zh": "环境构造复杂，结果受模拟器和任务设计影响。", "en": "Environment construction is complex and simulator/task design affects results."}},
+      {"method": {"zh": "环境执行评估", "en": "Environment execution evaluation"}, "paperIds": ["webarena-2024", "osworld-2024", "swe-bench-2024", "terminal-bench-2026"], "pros": {"zh": "接近真实 agent 工作负载，能看最终任务完成。", "en": "Close to real agent workloads and measures final task completion."}, "cons": {"zh": "成本高，随机性强，错误归因困难。", "en": "Expensive, stochastic, and hard to attribute failures."}},
+      {"method": {"zh": "安全与治理评估", "en": "Safety and governance evaluation"}, "paperIds": ["agentharm-2025", "toolemu-2023", "mcp-landscape-2025", "tool-illusion-2026"], "pros": {"zh": "关注权限、风险、prompt injection 和工具收益真实性。", "en": "Covers permissions, risk, prompt injection, and whether tools genuinely help."}, "cons": {"zh": "评价标准仍分散，难以和能力 benchmark 统一。", "en": "Criteria remain fragmented and hard to unify with capability benchmarks."}},
+      {"method": {"zh": "MCP/runtime 评估", "en": "MCP/runtime evaluation"}, "paperIds": ["mcp-atlas-2026", "mcp-agentbench-2026", "osworld-mcp-2026", "livemcp-101-2025"], "pros": {"zh": "直接评估真实工具服务器、多 server 编排和协议层能力。", "en": "Directly tests real tool servers, multi-server orchestration, and protocol-layer ability."}, "cons": {"zh": "2025-2026 新方向，数据和结论还在快速变化。", "en": "A fast-moving 2025-2026 direction with evolving data and conclusions."}}
+    ],
+    "benchmarkScales": [
+      {"dataset": "ToolBench / ToolLLM", "scale": "16000+ APIs", "focus": "REST API learning and evaluation", "paperIds": ["toolllm-toolbench-2024"]},
+      {"dataset": "ToolHop", "scale": "995 queries / 3912 tools", "focus": "multi-hop tool dependency", "paperIds": ["toolhop-2025"]},
+      {"dataset": "MCP-AgentBench", "scale": "33 servers / 188 tools / 600 queries", "focus": "MCP-mediated tool use", "paperIds": ["mcp-agentbench-2026"]},
+      {"dataset": "MCP-Atlas", "scale": "real MCP servers / 220 tools", "focus": "multi-server MCP workflow", "paperIds": ["mcp-atlas-2026"]},
+      {"dataset": "MASSIVE-Agents", "scale": "52 languages", "focus": "multilingual function calling", "paperIds": ["massive-agents-2025"]},
+      {"dataset": "SWE-bench", "scale": "real GitHub issues", "focus": "repository-level coding agents", "paperIds": ["swe-bench-2024"]}
+    ],
+    "challengeMatrix": [
+      {"challenge": {"zh": "工具幻觉", "en": "Tool hallucination"}, "severity": {"zh": "高", "en": "High"}, "progress": {"zh": "API grounding、schema matching 和 tool retrieval 已有明显进展。", "en": "API grounding, schema matching, and tool retrieval have improved."}, "keyData": "Gorilla, ToolLLM, BFCL", "paperIds": ["gorilla-2024", "toolllm-toolbench-2024", "bfcl-2025", "toolgen-2025"]},
+      {"challenge": {"zh": "多跳工具依赖", "en": "Multi-hop tool dependency"}, "severity": {"zh": "高", "en": "High"}, "progress": {"zh": "ToolHop、NESTFUL 开始专门测试工具链和嵌套 API 调用。", "en": "ToolHop and NESTFUL specifically test tool chains and nested API calls."}, "keyData": "995 queries / 3912 tools; nested API sequences", "paperIds": ["toolhop-2025", "nestful-2025", "meta-tool-2025"]},
+      {"challenge": {"zh": "状态漂移", "en": "State drift"}, "severity": {"zh": "高", "en": "High"}, "progress": {"zh": "tau-bench、ToolSandbox 和 MINT 把状态、反馈、用户模拟纳入评估。", "en": "tau-bench, ToolSandbox, and MINT include state, feedback, and user simulation."}, "keyData": "stateful user-agent-tool interaction", "paperIds": ["tau-bench-2025", "toolsandbox-2025", "mint-2023"]},
+      {"challenge": {"zh": "权限与有害工具使用", "en": "Permissions and harmful tool use"}, "severity": {"zh": "极高", "en": "Critical"}, "progress": {"zh": "AgentHarm、ToolEmu 和 MCP security 论文开始系统化讨论风险。", "en": "AgentHarm, ToolEmu, and MCP security work systematize risks."}, "keyData": "malicious multi-step tasks; emulated sandbox; MCP threat taxonomy", "paperIds": ["agentharm-2025", "toolemu-2023", "mcp-landscape-2025"]},
+      {"challenge": {"zh": "工具收益不稳定", "en": "Unstable tool benefit"}, "severity": {"zh": "中高", "en": "Medium-high"}, "progress": {"zh": "The Tool Illusion 提醒 web agents 中工具使用不一定稳定提升能力。", "en": "The Tool Illusion argues that tool use in web agents may not consistently improve ability."}, "keyData": "critical evidence for web-agent tool use", "paperIds": ["tool-illusion-2026", "agentless-2024"]},
+      {"challenge": {"zh": "跨语言工具使用", "en": "Cross-lingual tool use"}, "severity": {"zh": "中", "en": "Medium"}, "progress": {"zh": "MASSIVE-Agents 开始覆盖多语言 function calling，但中文和本地工具生态仍缺。", "en": "MASSIVE-Agents covers multilingual function calling, but Chinese/local tool ecosystems remain underexplored."}, "keyData": "52 languages", "paperIds": ["massive-agents-2025"]}
+    ],
+    "challengeSolutions": [
+      {"problem": {"zh": "工具发现与幻觉", "en": "Tool discovery and hallucination"}, "solution": {"zh": "用 API retrieval、schema grounding、tool-token generation 降低工具编造和误调用。", "en": "Use API retrieval, schema grounding, and tool-token generation to reduce invented or misused tools."}, "paperIds": ["gorilla-2024", "toolllm-toolbench-2024", "toolgen-2025", "meta-tool-2025"]},
+      {"problem": {"zh": "复杂工具链", "en": "Complex tool chains"}, "solution": {"zh": "用 multi-hop benchmark、nested API sequence 和 meta-task planning 评估并改进链式调用。", "en": "Use multi-hop benchmarks, nested API sequences, and meta-task planning to evaluate and improve chained calls."}, "paperIds": ["toolhop-2025", "nestful-2025", "meta-tool-2025", "seer-2025"]},
+      {"problem": {"zh": "状态化任务失败", "en": "Stateful task failure"}, "solution": {"zh": "引入用户模拟、数据库状态检查、trajectory logging 和 stepwise experience recall。", "en": "Introduce user simulation, database-state checks, trajectory logging, and stepwise experience recall."}, "paperIds": ["tau-bench-2025", "toolsandbox-2025", "mint-2023", "seer-2025"]},
+      {"problem": {"zh": "协议与运行时治理", "en": "Protocol and runtime governance"}, "solution": {"zh": "围绕 MCP server、权限、安全 threat model 和 audit trail 建立 runtime 评估。", "en": "Build runtime evaluation around MCP servers, permissions, security threat models, and audit trails."}, "paperIds": ["mcp-atlas-2026", "mcp-agentbench-2026", "mcp-bench-2025", "mcp-landscape-2025", "agentharm-2025"]}
+    ],
+    "trends": [
+      {"title": {"zh": "协议原生工具层", "en": "Protocol-native tool layer"}, "detail": {"zh": "工具访问从 prompt 约定转向显式协议、schema、resource 和 MCP server。", "en": "Tool access shifts from prompt conventions to explicit protocols, schemas, resources, and MCP servers."}, "paper": "MCP-Atlas / LiveMCP-101"},
+      {"title": {"zh": "状态化评估", "en": "Stateful evaluation"}, "detail": {"zh": "工具调用不再只测单步参数，而是测多轮用户、数据库状态和策略约束。", "en": "Tool calls are evaluated across multi-turn users, database state, and policy constraints."}, "paper": "tau-bench / ToolSandbox"},
+      {"title": {"zh": "Computer-use agents", "en": "Computer-use agents"}, "detail": {"zh": "Agent 越来越多地操作浏览器、终端、IDE 和桌面应用。", "en": "Agents increasingly operate browsers, terminals, IDEs, and desktop applications."}, "paper": "WebArena / OSWorld / SWE-bench"},
+      {"title": {"zh": "安全与治理前置", "en": "Safety and governance shift left"}, "detail": {"zh": "权限、prompt injection、数据泄露和有害任务成为工具层设计的一等问题。", "en": "Permissions, prompt injection, data leakage, and harmful tasks become first-class tool-layer design problems."}, "paper": "AgentHarm / ToolEmu / MCP security"}
+    ],
+    "gaps": [
+      {"title": {"zh": "统一的 tool-use layer taxonomy", "en": "Unified tool-use layer taxonomy"}, "current": {"zh": "现有论文常把 API、web、OS、coding、MCP 和 evaluation 混在一起。", "en": "Existing papers often mix API, web, OS, coding, MCP, and evaluation categories."}, "opportunity": {"zh": "建立面向 Model-Native Agent 的工具层分类框架。", "en": "Build a tool-layer taxonomy specifically for model-native agents."}},
+      {"title": {"zh": "工具层评估协议", "en": "Tool-layer evaluation protocol"}, "current": {"zh": "不同 benchmark 关注点分散，难以横向比较。", "en": "Benchmarks emphasize different aspects and are hard to compare."}, "opportunity": {"zh": "统一评估选择、调用、状态更新、恢复、安全和成本。", "en": "Unify evaluation of selection, invocation, state update, recovery, safety, and cost."}},
+      {"title": {"zh": "中文与跨语言工具使用", "en": "Chinese and cross-lingual tool use"}, "current": {"zh": "主流 benchmark 多为英文环境和英文工具文档。", "en": "Mainstream benchmarks mostly use English environments and tool docs."}, "opportunity": {"zh": "研究中文工具文档、中文网页和双语工具调用。", "en": "Study Chinese tool docs, Chinese web environments, and bilingual tool invocation."}},
+      {"title": {"zh": "可审计工具轨迹", "en": "Auditable tool trajectories"}, "current": {"zh": "很多 agent 只展示最终答案，缺少可复查的 action/evidence trail。", "en": "Many agents expose final answers but weak action/evidence trails."}, "opportunity": {"zh": "构建可审计的 tool-use report 页面和错误分析视图。", "en": "Build auditable tool-use report pages and error-analysis views."}}
+    ],
+    "discussion": [
+      {"zh": "Tool-use layer 和普通 function calling 的边界在哪里？", "en": "Where is the boundary between a tool-use layer and ordinary function calling?"},
+      {"zh": "MCP 是否会成为 Model-Native Agent 的工具接口标准？", "en": "Will MCP become the standard tool interface for model-native agents?"},
+      {"zh": "工具层最核心的能力是 tool retrieval、planning、state tracking，还是 error recovery？", "en": "Is the core capability tool retrieval, planning, state tracking, or error recovery?"},
+      {"zh": "评估工具调用成功时，应该看参数正确、环境状态正确、任务完成，还是用户可审计？", "en": "Should tool-call success mean correct arguments, correct environment state, task completion, or user auditability?"},
+      {"zh": "web/computer-use 是否应该被看作 API tool-use 的自然延伸？", "en": "Should web/computer-use be treated as a natural extension of API tool-use?"},
+      {"zh": "这个项目更适合做 taxonomy/review hub、benchmark，还是 tool-use layer 可视化分析工具？", "en": "Should this project become a taxonomy/review hub, a benchmark, or a visual analysis tool for the tool-use layer?"}
+    ],
+    "appendix": [
+      {"metric": {"zh": "论文库位置", "en": "Paper database path"}, "value": "src/data/papers.json", "source": "local JSON"},
+      {"metric": {"zh": "核心筛选原则", "en": "Core inclusion rule"}, "value": "tool-use layer contribution", "source": "project scope"},
+      {"metric": {"zh": "引用量说明", "en": "Citation caveat"}, "value": "approximate; should be verified", "source": "manual seed data"},
+      {"metric": {"zh": "当前实现栈", "en": "Implementation stack"}, "value": "React + Vite + Recharts", "source": "package.json"},
+      {"metric": {"zh": "双语切换", "en": "Language switch"}, "value": "zh / en", "source": "React state"}
+    ]
+  }
+}
